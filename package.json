@@ -1,7 +1,7 @@
 {
   "name": "Serena Dang Tailoring and Alterations Website",
   "type": "module",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "engines": {
     "node": ">=24.21.0"
   },
