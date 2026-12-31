@@ -331,6 +331,33 @@ h1, h2, h3 {
   margin-bottom: 2rem;
 }
 
+.acceptance-notice {
+  max-width: 38rem;
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  border: 0;
+  background: #f1e8dc;
+  text-align: center;
+}
+
+.acceptance-notice h3 {
+  margin: 0 0 0.6rem;
+  color: #6f523e;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.acceptance-notice p {
+  margin: 0.35rem 0;
+  color: #514238;
+  line-height: 1.5;
+}
+
+.acceptance-notice strong {
+  font-size: 1.05rem;
+}
+
 .pricing-note h5 {
   margin: 0 0 0.75rem;
   color: #8a6a52;
